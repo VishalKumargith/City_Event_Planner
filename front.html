@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    
+    <link rel="stylesheet" href="./front.css">
+    <title>Home Page</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div><img src="./assets/logo.png" alt="logo"></div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/contact.html">Contact us</a></li>
+                    <li><a href="./signin.html">Sign in</a></li>
+                    
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        
+        <div class="slider">
+            <div class="slides"> 
+                <img src="./assets/wedding-img2.jpg" class="slide" alt="weddingimage">
+                <img src="./assets/wedding-img3.jpg" class="slide" alt="weddingimage">
+                 <img src="./assets/wedding-img1.jpg" class="slide" alt="weddingimage">
+                <img src="./assets/haldi-img.jpg" class="slide" alt="weddingimage">
+                <img src="./assets/haldi-img2.jpg" class="slide" alt="weddingimage">
+                
+            </div>
+        </div>
+        
+
+        <div>
+            <h2>[Welcome To <span class="title">City Event Planner]</span></h2>
+            <br/>
+            <p>
+                <span>City Event Planner</span> is a professionally managed event-planning agency dedicated to crafting extraordinary celebrations with precision, creativity, and elegance. Our mission is to deliver seamless, stress-free, and beautifully curated events that reflect your vision while maintaining the highest standards of <span>professionalism</span> and quality.<br><br>With a team of experienced planners, designers, and coordinators, we focus on every detail—from venue selection and decorate styling to guest management and on-day execution. Every event we handle is guided by timely communication, transparent planning, and a commitment to excellence.<br><br>But beyond the logistics, our work is driven by emotion. We believe every event is a story, and every client brings a dream waiting to be shaped. Whether it's a wedding full of romance, a haldi filled with sunshine, a mehandi decorated with artistry, or a celebration that marks a milestone—our purpose is to make your moments unforgettable.We blend warmth with professionalism, creativity with discipline, and dreams with reality.<br><br>At City Event Planner, your happiness becomes our inspiration, your ideas become our blueprint, and your celebration becomes our <span>masterpiece</span>.
+            </p>
+        </div>
+
+    </main>
+
+    <br/>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-left">
+                <ul>
+                    <li>Contact No: 1234567890</li>
+                    <li>Mail: cityeventplanner@gmail.com</li>
+                    <li>Address: Naya Tola Patna City, Bihar</li>
+                </ul>
+            </div>
+
+            <div class="footer-right">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Help</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script>
+        let index = 0;
+        const slides = document.querySelectorAll(".slide");
+
+        function showSlide() {
+            slides.forEach(slide => slide.classList.remove("active"));
+            slides[index].classList.add("active");
+
+            index++;
+            if (index === slides.length) index = 0;
+        }
+
+        showSlide(); 
+        setInterval(showSlide, 6000);
+    </script>
+
+</body>
+</html>
